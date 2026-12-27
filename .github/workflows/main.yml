@@ -1,3 +1,4 @@
+
 name: Generate playlist manually
 
 # ⚠️注意：请不要在 fork 的仓库中添加 `on: schedule` 定时任务（cron）。
@@ -205,7 +206,7 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
   deploy-pages:
-    needs: [generate, publish-release]
+    needs: generate
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
